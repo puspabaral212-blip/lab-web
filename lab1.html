@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Profile</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #2874a6;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        h1 {
+            color: white;
+        }
+
+        h1::first-letter {
+            color: bisque;
+        }
+
+        nav {
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .welcome {
+            text-align: center;
+            color: #2874a6;
+            background-color: #dceaf5;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: white;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .container h2 {
+            color: #2874a6;
+        }
+
+        img {
+            width: 250px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .ccontainer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            background-color: #eaf2f8;
+            padding: 20px;
+            flex: 1 1 200px;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #2874a6;
+        }
+
+        li {
+            margin: 10px;
+        }
+
+        footer {
+            background-color: #2874a6;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media screen and (max-width: 600px) {
+
+            body {
+                background-color: #e8f1f8;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .ccontainer {
+                flex-direction: column;
+            }
+
+            .container {
+                margin: 12px;
+                padding: 15px;
+            }
+        }
+
+        @media screen and (min-width: 601px) and (max-width: 950px) {
+
+            body {
+                background-color: #e6e9f5;
+            }
+
+            .card {
+                flex: 40%;
+            }
+        }
+
+        @media screen and (min-width: 951px) and (max-width: 1200px) {
+
+            body {
+                background-color: #f5e8e8;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Personal Profile</h1>
+
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#goals">Academic Goals</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="welcome">
+        <h2>Hello, Welcome to My Website!</h2>
+        <p>This is my personal profile webpage.</p>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="container">
+
+        <h2>About Me</h2>
+
+        <p>Hello! My name is Pushpa. I am a student interested in
+        technology, programming, and web development.</p>
+
+        <p>I enjoy learning new things and improving my technical skills.</p>
+
+        <img src="image.jpeg" alt="My Profile Image">
+
+    </section>
+
+    <!-- Academic Goals -->
+    <section id="goals" class="container">
+
+        <h2>My Academic Goals</h2>
+
+        <div class="ccontainer">
+
+            <div class="card">
+                <h3>Goal 1</h3>
+                <p>Learn HTML, CSS, and JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <h3>Goal 2</h3>
+                <p>Improve programming skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>Goal 3</h3>
+                <p>Learn web development.</p>
+            </div>
+
+            <div class="card">
+                <h3>Goal 4</h3>
+                <p>Build real-world projects.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Hobbies and Skills -->
+    <section id="hobbies" class="container">
+
+        <h2>My Hobbies and Skills</h2>
+
+        <ul>
+            <li>Learning new technologies</li>
+            <li>Programming</li>
+            <li>Watching educational videos</li>
+            <li>Exploring computers</li>
+        </ul>
+
+    </section>
+
+    <!-- Useful Websites -->
+    <section class="container">
+
+        <h2>Useful Websites</h2>
+
+        <p>
+            <a href="https://www.google.com" target="_blank">
+                Google
+            </a>
+        </p>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container">
+
+        <h2>Contact Information</h2>
+
+        <p>Email: puspabaral212@gmail.com</p>
+
+    </section>
+
+    <footer>
+        <p>Thank you for visiting my webpage!</p>
+    </footer>
+
+</body>
+</html>
